@@ -34,7 +34,7 @@ export function BigCountdown({ target }: { target: string }) {
     <div className="flex items-center gap-2">
       {boxes.map((b, i) => (
         <div key={b.l} className="flex items-center gap-2">
-          <div className="flex flex-col items-center justify-center rounded-xl border border-border bg-card/80 px-3 py-2 min-w-[68px]">
+          <div className="flex flex-col items-center justify-center rounded-xl border border-border bg-card/80 px-3 py-2 min-w-17">
             <span className="text-2xl font-bold text-pink leading-none">{pad(b.v)}</span>
             <span className="text-[10px] tracking-wider text-muted mt-1">{b.l}</span>
           </div>
