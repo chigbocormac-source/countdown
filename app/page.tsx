@@ -38,7 +38,7 @@ export default function HomePage() {
             className="w-full bg-transparent text-sm outline-none placeholder:text-muted"
           />
         </div>
-        <button className="grid h-11 w-11 place-items-center rounded-xl bg-gradient-to-br from-pink to-purple glow-pink">
+        <button className="grid h-11 w-11 place-items-center rounded-xl bg-linear-to-br from-pink to-purple glow-pink">
           <SlidersHorizontal size={18} />
         </button>
       </div>
@@ -47,7 +47,7 @@ export default function HomePage() {
       <section className="relative overflow-hidden rounded-2xl border border-border bg-card">
         <div className="relative h-56">
           <img src={featuredEvent.image} alt="" className="absolute inset-0 h-full w-full object-cover" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#130a1f] via-[#130a1f]/40 to-transparent" />
+          <div className="absolute inset-0 bg-linear-to-t from-card via-card/40 to-transparent" />
 
           <div className="absolute left-3 top-3 flex gap-2">
             <span className="rounded-full bg-black/50 backdrop-blur px-3 py-1 text-[10px] font-semibold tracking-wide border border-white/10">
@@ -84,7 +84,7 @@ export default function HomePage() {
           </p>
           <BigCountdown target={featuredEvent.target} />
           <div className="mt-4 flex justify-end">
-            <button className="flex items-center gap-2 rounded-xl bg-gradient-to-r from-pink to-purple px-5 py-2.5 text-sm font-semibold glow-pink">
+            <button className="flex items-center gap-2 rounded-xl bg-linear-to-r from-pink to-purple px-5 py-2.5 text-sm font-semibold glow-pink">
               Get Tickets <ArrowRight size={16} />
             </button>
           </div>
