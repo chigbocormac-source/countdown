@@ -52,7 +52,7 @@ export const events: EventItem[] = [
     time: "9:00 PM",
     location: "Polo Park, Enugu",
     hype: 94,
-    image: "https://images.unsplash.com/photo-1571266028243-d220c9c3b2b2?w=800&q=80",
+    image: "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80",
   },
 ];
 
