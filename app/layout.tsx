@@ -14,7 +14,7 @@ export default function RootLayout({
     <html lang="en">
       <body className="antialiased">
         {/* phone-width shell */}
-        <main className="mx-auto w-full max-w-[480px] min-h-dvh px-4 pb-28 pt-4">
+        <main className="mx-auto w-full max-w-120 min-h-dvh px-4 pb-28 pt-4">
           {children}
         </main>
         <BottomNav />
